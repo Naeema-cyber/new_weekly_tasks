@@ -1,0 +1,7 @@
+ask = input("Add 3 items to your shopping list:")
+shopping_list = tuple(ask)
+shopping_list = list(ask)
+ask2 = input("Add 2 more items:")
+new_shopping_list = shopping_list.append(ask2)
+t = tuple(new_shopping_list)
+print(t)
